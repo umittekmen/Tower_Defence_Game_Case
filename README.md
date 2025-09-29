@@ -167,58 +167,6 @@ Assets/
 - **3D Movement:** Transform.position ile Z ekseni
 - **Gravity:** Kapalı (2D karakterler için)
 
-## 📚 Öğrenilen Konular (Yeni Başlayanlar İçin)
-
-### **Unity Temelleri**
-- **GameObject ve Component:** Objeler ve script'lerin ilişkisi
-- **Prefab Sistemi:** Yeniden kullanılabilir objeler
-- **Transform:** Pozisyon, rotasyon, ölçek kontrolü
-- **Inspector:** Obje özelliklerini düzenleme
-
-### **Scripting (C#)**
-- **MonoBehaviour:** Unity script'lerinin temel sınıfı
-- **Start() ve Update():** Script yaşam döngüsü
-- **Public/Private:** Değişken erişim seviyeleri
-- **GetComponent:** Objelerden component alma
-- **FindFirstObjectByType:** Sahne içinde obje bulma
-
-### **Input Sistemi**
-- **InputAction:** Modern Unity input sistemi
-- **Key Bindings:** Tuş atamaları
-- **Enable/Disable:** Runtime input kontrolü
-- **WasPressedThisFrame:** Tek seferlik input kontrolü
-
-### **UI Sistemi**
-- **Canvas:** UI elementlerinin ana container'ı
-- **Panel:** UI grupları için container
-- **TextMeshPro:** Gelişmiş text sistemi
-- **Button Events:** Buton tıklama olayları
-- **Canvas Scaler:** Farklı ekran boyutları için ölçeklendirme
-
-### **Collision Detection**
-- **OnTriggerEnter2D:** 2D çarpışma algılama
-- **CompareTag:** Tag kontrolü
-- **LayerMask:** Çarpışma filtreleme
-- **Physics2D.OverlapCircleAll:** Dairesel alan tarama
-
-### **Animasyon Sistemi**
-- **Animator:** Animasyon kontrolü
-- **SetBool:** Boolean animasyon parametreleri
-- **SetTrigger:** Trigger animasyon parametreleri
-- **HasParameter:** Animasyon parametresi kontrolü
-
-### **Enemy Type Sistemi**
-- **Enum System:** EnemyType enum ile tip tanımlama
-- **Stats Variation:** Her tip için farklı can, hız, hasar değerleri
-- **Color System:** SpriteRenderer.color ile renk değişimi (görsel olarak uygulanmıyor)
-- **ApplyEnemyTypeSettings:** Tip ayarlarını otomatik uygulama
-
-### **Debug ve Hata Ayıklama**
-- **Debug.Log:** Console'a mesaj yazma
-- **Console Window:** Hata ve mesaj görüntüleme
-- **Inspector Debugging:** Obje durumunu kontrol etme
-- **Error Messages:** Hata mesajlarını anlama
-
 ## 🎯 Varsayımlar ve Notlar
 
 ### **Varsayımlar**
@@ -269,7 +217,3 @@ Assets/
 
 ---
 
-**Geliştirici:** AI Assistant  
-**Tarih:** 2024  
-**Versiyon:** 1.0  
-**Platform:** Unity 2022.3 LTS
